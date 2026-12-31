@@ -5,7 +5,7 @@
 
 <br/>
 
-<img src="developer.gif" width="100%" alt="Developer Terminal" />
+<img src="./developer.gif" width="100%" alt="Developer Terminal" />
 
 </div>
 

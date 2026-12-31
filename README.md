@@ -3,10 +3,8 @@
 
 <img src="header.svg" width="100%" alt="Viky Afwan Khalid" />
 
-<br/>
-
-<img src="./developer.gif" width="100%" alt="Developer Terminal" />
-
+<div align="center">
+  <img src="./developer.gif" width="100%" />
 </div>
 
 ---

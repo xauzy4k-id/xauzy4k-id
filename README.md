@@ -4,6 +4,6 @@
 
 <br/>
 
-<img src="developer.svg" width="100%" />
+<img src="developer.gif" width="100%" />
 
 </div>

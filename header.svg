@@ -1,0 +1,23 @@
+
+<svg fill="none" viewBox="0 0 800 180" width="100%" height="180" xmlns="http://www.w3.org/2000/svg">
+  <foreignObject width="100%" height="100%">
+    <div xmlns="http://www.w3.org/1999/xhtml" style="width:100%;height:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;font-family:sans-serif">
+      <style>
+        @import url('https://fonts.googleapis.com/css2?family=Syne:wght@700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap');
+        .name{font-family:'Syne',sans-serif;font-size:48px;font-weight:800;margin:0;background:linear-gradient(135deg,#10b981,#06d6a0 40%,#06b6d4);-webkit-background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 12px rgba(6,182,212,.3))}
+        .subtitle{font-family:'Syne',sans-serif;color:#a3aeb8;font-size:16px;margin-top:8px;font-weight:700;letter-spacing:.5px}
+        .badges{display:flex;gap:16px;justify-content:center;margin-top:25px;font-family:'JetBrains Mono',monospace}
+        .badge{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:4px;font-size:13px;font-weight:500;background:rgba(16,185,129,.05);border:1px solid rgba(16,185,129,.3);color:#a3e6d3}
+        .cyan{background:rgba(6,182,212,.05);border-color:rgba(6,182,212,.3);color:#93c5fd}
+      </style>
+      <div>
+        <h1 class="name">VIKY AFWAN KHALID</h1>
+        <div class="subtitle">🚀 Building Modern Digital Interfaces &amp; Interactive Experiences 🚀</div>
+        <div class="badges">
+          <div class="badge">{} Frontend Developer</div>
+          <div class="badge cyan">📍 Jawa Barat, Indonesia</div>
+        </div>
+      </div>
+    </div>
+  </foreignObject>
+</svg>

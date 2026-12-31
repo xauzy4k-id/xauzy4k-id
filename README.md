@@ -1,42 +1,59 @@
 
 <div align="center">
 
-<img src="header.svg" width="100%" />
+<img src="header.svg" width="100%" alt="Viky Afwan Khalid" />
 
 <br/>
 
-<img src="developer.gif" width="100%" />
+<img src="developer.gif" width="100%" alt="Developer Terminal" />
+
+</div>
+
+---
+
+<h3 align="center">ABOUT ME</h3>
+
+<p align="center">
+  A student passionate about technology, especially
+  <b>Frontend and Backend Development.</b>
+  <br/>
+  I enjoy learning, experimenting, and building digital projects.
+</p>
 
 <br/>
 
-### 🚀 About Me
+<h3 align="center">TECHNOLOGIES &amp; TOOLS</h3>
 
-I'm a student passionate about Frontend & Backend Development. I enjoy building modern websites and exploring new technologies.
+<div align="center">
 
-### 💻 Tech Stack
+<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,threejs,git,github&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=html,css,js,nodejs,threejs,git,github" />
-
-<br/><br/>
-
-### 📊 GitHub Statistics
-
-<img src="https://github-readme-stats.vercel.app/api?username=xauzy4k-id&show_icons=true&theme=transparent&title_color=10b981&icon_color=10b981&text_color=a3e6d3&border_color=10b981&hide_border=false" />
+</div>
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xauzy4k-id&layout=compact&theme=transparent&title_color=10b981&text_color=a3e6d3&border_color=10b981" />
+<h3 align="center">GITHUB STATISTICS</h3>
 
-<br/><br/>
+<div align="center">
 
-### 🌐 Connect With Me
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=xauzy4k-id&show_icons=true&hide_border=true&bg_color=0D1117&title_color=10B981&icon_color=10B981&text_color=A3E6D3" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xauzy4k-id&layout=compact&hide_border=true&bg_color=0D1117&title_color=10B981&text_color=A3E6D3" />
+
+</div>
+
+<br/>
+
+<h3 align="center">CONNECT WITH ME</h3>
+
+<div align="center">
 
 <a href="https://xauzy4k.my.id">
-  <img src="https://img.shields.io/badge/Portfolio-Xauzy4K-10b981?style=for-the-badge&logo=googlechrome&logoColor=white" />
+<img src="https://img.shields.io/badge/PORTFOLIO-10B981?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
 <br/><br/>
 
-**"Turning ideas into digital experiences."**
+<sub>Building, Learning &amp; Creating.</sub>
 
 </div>
